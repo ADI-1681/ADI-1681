@@ -64,7 +64,11 @@
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=ADI-1681&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ADI-1681&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true"
+    alt="Aditya's GitHub Activity Graph"
+  />
 </p>
 
 ### 💭 Dev Quote
