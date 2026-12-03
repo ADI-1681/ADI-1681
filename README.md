@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/ADI-1681">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Aditya" alt="Hello! I&#39;m Aditya" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00D9FF&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Aditya" alt="Hello! I'm Aditya" />
   </a>
 </p>
 
