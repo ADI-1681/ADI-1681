@@ -1,81 +1,143 @@
-<p align="center">
-  <a href="https://github.com/ADI-1681">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Aditya" alt="Hello! I&#39;m Aditya" />
-  </a>
-</p>
+&#x20;\<!-- README.md -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=%F0%9F%92%BB%20Computer%20Science%20Engineering%20Student%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Enthusiast;I%20love%20turning%20ideas%20into%20real-world%20projects%20using%20**Full-Stack%20Development%2C%20AI%2C%20and%20modern%20web%20technologies**." alt="Typing headlines" />
-</p>
+\<div align="center">
 
-### 🚀 About Me
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:238636&height=200&section=header&text=Aditya%20Srivastava&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0d1117,50:161b22,100:238636\&height=200\&section=header\&text=Aditya%20Srivastava\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver\&descAlignY=58\&descSize=17)" width="100%" />
 
-- 🎓 B.Tech CSE Student at **Uttaranchal University**  
-- 💻 Passionate about **Full-Stack Web Development**  
-- 🤖 Interested in **Artificial Intelligence &amp; Machine Learning**  
-- 🧠 Currently improving my **DSA &amp; problem-solving skills**  
-- 🌱 Exploring **AI-powered applications**  
-- 🔥 Love building projects and experimenting with new technologies  
-- 🎮 Gamer &amp; Tech Enthusiast  
-- 📍 India
+\<a href="[https://github.com/ADI-1681](https://github.com/ADI-1681)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full-Stack+Web+Developer;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Solve+Real+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=2EA043\&center=true\&vCenter=true\&width=700\&lines=Computer+Science+Engineering+Student;Full-Stack+Web+Developer;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Solve+Real+Problems)" /> \</a>
 
-### 🛠️ Tech Stack
+\<br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-</p>
+\<a href="[https://github.com/ADI-1681](https://github.com/ADI-1681)">
+\<img src="[https://komarev.com/ghpvc/?username=ADI-1681&style=for-the-badge&color=238636&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=ADI-1681\&style=for-the-badge\&color=238636\&label=PROFILE+VIEWS)" />
+\</a>
+\<a href="[https://github.com/ADI-1681?tab=followers](https://github.com/ADI-1681?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/ADI-1681?style=for-the-badge&color=238636&label=FOLLOWERS](https://img.shields.io/github/followers/ADI-1681?style=for-the-badge\&color=238636\&label=FOLLOWERS)" />
+\</a>
 
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/aditya-srivastava-3a1866335/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://myportfolio-bay-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:adityasrivastava20060825@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ADI-1681&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ADI-1681&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ADI-1681&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true"
-    alt="Aditya's GitHub Activity Graph"
-  />
-</p>
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+\</div>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/ADI-1681">ADI-1681</a></i></p>
+
+## 👨‍💻 About Me
+
+```javascript
+const aditya = {
+    name: "Aditya Srivastava",
+    education: "B.Tech Computer Science & Engineering",
+    university: "Uttaranchal University",
+    location: "India 🇮🇳",
+
+    interests: [
+        "Full-Stack Development",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Structures & Algorithms"
+    ],
+
+    currentlyLearning: [
+        "Advanced DSA",
+        "Backend Development",
+        "AI-powered Applications"
+    ],
+
+    goal: "Building impactful software and growing as a developer",
+
+    funFact: "I love turning ideas into working projects!"
+};
+```
+
+- 🎓 Computer Science Engineering student.
+- 💻 Passionate about building modern web applications.
+- 🤖 Exploring AI and Machine Learning.
+- 🧠 Improving problem-solving and DSA skills.
+- 🚀 Interested in developing real-world software solutions.
+- 🎮 Gamer and technology enthusiast.
+
+---
+
+## ⚡ Tech Arsenal
+
+**Languages**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,php](https://skillicons.dev/icons?i=c,cpp,java,python,js,php)" /> \</p>
+
+**Frontend Development**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite)" /> \</p>
+
+**Backend & Database**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,supabase](https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,supabase)" /> \</p>
+
+**Tools & Platforms**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel)" /> \</p>
+
+---
+
+
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ADI-1681&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2EA043&icon_color=2EA043&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=ADI-1681\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=2EA043\&icon_color=2EA043\&text_color=C9D1D9)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ADI-1681&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2EA043&text_color=C9D1D9&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=ADI-1681\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=2EA043\&text_color=C9D1D9\&langs_count=8)" />
+
+\<br/>\<br/>
+
+\<img width="65%" src="[https://streak-stats.demolab.com?user=ADI-1681&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=2EA043](https://streak-stats.demolab.com?user=ADI-1681\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=2EA043\&fire=2EA043\&currStreakLabel=2EA043)" />
+
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ADI-1681&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ADI-1681\&bg_color=0d1117\&color=2ea043\&line=2ea043\&point=ffffff\&area=true\&hide_border=true)" />
+
+\</div>
+
+### 🐍 Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/ADI-1681/ADI-1681/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ADI-1681/ADI-1681/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake" />
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/aditya-srivastava-3a1866335/](https://www.linkedin.com/in/aditya-srivastava-3a1866335/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="[https://myportfolio-bay-tau.vercel.app/](https://myportfolio-bay-tau.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-238636?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+
+\<a href="mailto\:adityasrivastava20060825\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💭 Developer Mindset
+
+*"Great things are built one commit at a time."*
+
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=dark)" />
+
+\<br/>\<br/>
+
+**Thanks for visiting my profile!**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161b22,100:0d1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:238636,50:161b22,100:0d1117\&height=110\&section=footer)" width="100%" />
+
+\</div>
